@@ -1,0 +1,38 @@
+{
+  "name": "ddl-widget",
+  "version": "1.0.0",
+  "description": "Windows desktop DDL reminder widget",
+  "main": "dist-electron/main.cjs",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev:vite": "vite",
+    "build:electron": "node scripts/build-electron.mjs",
+    "dev": "npm run build:electron && concurrently -k -n VITE,ELECTRON \"vite\" \"wait-on http://127.0.0.1:5173 && electron . --dev\"",
+    "build": "vite build && npm run build:electron",
+    "start": "npm run build && electron .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "koffi": "^2.9.2",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^35.0.0",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5",
+    "wait-on": "^8.0.2"
+  }
+}

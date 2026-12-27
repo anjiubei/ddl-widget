@@ -1,0 +1,21 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.log
+.DS_Store
+
+# Keep local schedules, exported backups and settings out of Git.
+ddl-widget-data/
+*.json
+*.json.tmp
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+*.zip
+*.bak
+.env
+.env.*
+*.local
+*.pem
+*.key
